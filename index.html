@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Women Safety — SOS Alert</title>
+
+  <!-- Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome (icons) -->
+  <script src="https://kit.fontawesome.com/a2d9b6d55a.js" crossorigin="anonymous"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Decorative Blob -->
+  <img src="assets/bg_blob.png" class="page-blob" alt="">
+
+  <div class="container">
+
+    <!-- HEADER -->
+    <header class="header">
+      <div class="title-block">
+        <h1>Women Safety — SOS Alert</h1>
+        <p>A simple and reliable emergency alert system</p>
+      </div>
+
+      <div>
+        <a href="#send" class="btn nav-btn">
+          <i class="fa-solid fa-bolt"></i> Send Alert
+        </a>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+
+      <div class="hero-left">
+        <h2>Stay Safe. Stay Strong.</h2>
+        <p>
+          Quickly notify your trusted contact through an SOS SMS with your message and location.
+          Simple, fast, and designed for real-world emergencies.
+        </p>
+
+        <!-- Primary actions: Send Alert + One-Tap SOS -->
+        <div style="display:flex;gap:10px;align-items:center;margin-top:12px;">
+          <a href="#send" class="btn primary">
+            <i class="fa-solid fa-location-dot"></i> Send Alert Now
+          </a>
+
+          <!-- ======= ONE-TAP SOS BUTTON (kept) ======= -->
+          <button id="sosBtn" class="btn primary" style="margin-left:0;background:linear-gradient(90deg,#ff4f7a,#c77dff);">
+            <i class="fa-solid fa-bolt"></i> One-Tap SOS
+          </button>
+          <!-- ======================================================= -->
+        </div>
+
+      </div>
+
+      <!-- NOTE: woman illustration removed as requested -->
+    </section>
+
+    <!-- FORM CARD -->
+    <section id="send" class="card">
+      <h3><i class="fa-solid fa-bell"></i> Emergency Alert Form</h3>
+
+      <form id="alertForm" class="form-grid" autocomplete="off">
+
+        <div class="field">
+          <label>Your Name</label>
+          <input id="name" type="text" placeholder="Enter your name" required />
+        </div>
+
+        <div class="field">
+          <label>Recipient Phone Number</label>
+          <input id="phone" type="tel" placeholder="+911234567890" required />
+        </div>
+
+        <div class="field full">
+          <label>Your Location</label>
+          <input id="location" type="text" placeholder="Mall, Street, Google Maps link" />
+        </div>
+
+        <div class="field full">
+          <label>Your Message</label>
+          <textarea id="message" rows="3">I need help. My location: </textarea>
+        </div>
+
+        <div class="field full actions">
+          <button type="button" id="sendBtn" class="btn primary">Send SMS</button>
+          <button type="button" id="saveBtn" class="btn secondary">Save Request</button>
+          <p id="status" class="status"></p>
+        </div>
+
+      </form>
+    </section>
+
+    <!-- TIPS CARD -->
+    <section class="card tips">
+      <h4><i class="fa-solid fa-lightbulb"></i> Safety Tips</h4>
+      <ol>
+        <li>Avoid isolated areas after dark whenever possible.</li>
+        <li>Share your travel details with a trusted contact.</li>
+        <li>Keep your phone charged when traveling.</li>
+      </ol>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <small>Women Safety Project • Built with HTML, CSS, JS & PHP</small>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

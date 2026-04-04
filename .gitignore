@@ -1,0 +1,8 @@
+config.php
+sms_log.txt
+.vscode/
+.idea/
+node_modules/
+vendor/
+.DS_Store
+Thumbs.db
